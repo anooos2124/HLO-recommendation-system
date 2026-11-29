@@ -7,3 +7,8 @@ dist/
 data/reviewed/
 .env
 .ipynb_checkpoints/
+
+artifacts/base/
+*.bin
+*.pt
+*.pth

@@ -1,0 +1,58 @@
+{
+  "started_utc": "2026-11-29T19:13:29.794203+00:00",
+  "status": "completed",
+  "task": "named_direct_parent_retrieval",
+  "git_commit": "c9a48c0a3e1c2e9516c9b3b770d4f2b0610cab1f",
+  "ontology_sha256": "b8e8bad2545126b90e5bc2a6d6fdfb47af4846ee8fda39eaf56326bd0e9aa342",
+  "splits": {
+    "train": 1922,
+    "validation": 642,
+    "test": 642
+  },
+  "split_sha256": {
+    "train": "516eb9841eeb684e5a910a10a2ee27439d71780f086a7f0e10f30905851ff4d3",
+    "validation": "e438ee00640ae39ee993f0bc4558ed92e5eb7eb09a09f78bb04b9bcccb6c58bd",
+    "test": "ea94600bb867089e31d5bccaef708146df1e285e034a05c2abdf89b1e82e11bb"
+  },
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "planned_epochs_per_neural_arm": 100,
+  "arms": {
+    "agent_template": {
+      "valid": 1.0,
+      "answer_f1": 1.0,
+      "exact_match": 1.0,
+      "answer_f1_std": 0.0,
+      "n": 642,
+      "families": 321
+    },
+    "mt5_direct": {
+      "valid": 0.9937694704049844,
+      "answer_f1": 0.9937694704049844,
+      "exact_match": 0.9937694704049844,
+      "answer_f1_std": 0.07868742018887906,
+      "n": 642,
+      "families": 321,
+      "best_epoch": 55,
+      "completed_epochs": 100,
+      "paired_f1_difference_ci95": [
+        -0.01557632398753894,
+        0.0
+      ]
+    },
+    "agent_mt5": {
+      "valid": 0.9937694704049844,
+      "answer_f1": 0.9937694704049844,
+      "exact_match": 0.9937694704049844,
+      "answer_f1_std": 0.07868742018887906,
+      "n": 642,
+      "families": 321,
+      "best_epoch": 45,
+      "completed_epochs": 100,
+      "paired_f1_difference_ci95": [
+        -0.01557632398753894,
+        0.0
+      ]
+    }
+  }
+}

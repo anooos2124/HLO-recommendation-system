@@ -1,0 +1,10 @@
+{
+  "valid": 0.9937694704049844,
+  "answer_f1": 0.9937694704049844,
+  "exact_match": 0.9937694704049844,
+  "answer_f1_std": 0.07868742018887906,
+  "n": 642,
+  "families": 321,
+  "best_epoch": 55,
+  "completed_epochs": 100
+}

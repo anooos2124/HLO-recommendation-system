@@ -1,0 +1,22 @@
+{
+  "training_parameters": 344064,
+  "total_parameters": 300520832,
+  "seed": 42,
+  "epochs": 100,
+  "batch_size": 32,
+  "validation_epochs": "1 and multipliers of 5 and final",
+  "adapters": {
+    "rank": 8,
+    "alpha": 16,
+    "target": [
+      "q",
+      "v"
+    ],
+    "dropout": 0.05
+  },
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "precision": "float32",
+  "generation_beams": 3
+}
