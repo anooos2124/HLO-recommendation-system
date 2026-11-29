@@ -12,3 +12,8 @@ artifacts/base/
 *.bin
 *.pt
 *.pth
+
+artifacts/base/
+*.bin
+*.pt
+*.pth
