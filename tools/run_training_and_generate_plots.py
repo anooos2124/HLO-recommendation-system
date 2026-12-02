@@ -25,7 +25,7 @@ from hlo_recommender.models.bkt import BKTParameters, ordered, predict_events
 from hlo_recommender.data import validate_events
 from hlo_recommender.evaluation import binary_metrics
 from hlo_recommender.io import read_jsonl, write_json, write_jsonl, provenance
-from hlo_recommender.experiments import run_experiment
+from hlo_recommender.evaluation.experiments import run_experiment
 from hlo_recommender.io import config as load_config
 
 

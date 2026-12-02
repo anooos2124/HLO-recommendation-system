@@ -1,7 +1,8 @@
 """Question and assessment dataset contracts."""
 from __future__ import annotations
 from datetime import datetime
-from .io import object_digest
+import math
+from ..io import object_digest
 
 def validate_questions(rows: list[dict], *, require_reviewed: bool=False) -> None:
     if not rows:
@@ -64,3 +65,30 @@ def validate_events(rows: list[dict]) -> None:
         stamp = datetime.fromisoformat(row['timestamp'])
         if stamp.tzinfo is None:
             raise ValueError('Assessment timestamps must include a timezone')
+
+def validate_transitions(rows, state_dim, action_count):
+    if not rows:
+        raise ValueError('Transition dataset is empty')
+    seen = set()
+    for row in rows:
+        for key in ('episode_id', 'step', 'state', 'action', 'reward', 'next_state', 'done', 'allowed_actions', 'next_allowed_actions', 'data_status'):
+            if key not in row:
+                raise ValueError('Missing transition field: ' + key)
+        identity = (row['episode_id'], row['step'])
+        if identity in seen:
+            raise ValueError('Duplicate episode step')
+        seen.add(identity)
+        for key in ('state', 'next_state'):
+            if len(row[key]) != state_dim or any((not math.isfinite(x) for x in row[key])):
+                raise ValueError('Invalid policy state')
+        for key in ('allowed_actions', 'next_allowed_actions'):
+            if len(row[key]) != action_count or any((type(x) is not bool for x in row[key])):
+                raise ValueError('Invalid action mask')
+        if type(row['action']) is not int or not 0 <= row['action'] < action_count:
+            raise ValueError('Invalid action')
+        if not row['allowed_actions'][row['action']]:
+            raise ValueError('Observed action is not eligible')
+        if type(row['done']) is not bool or not math.isfinite(row['reward']):
+            raise ValueError('Invalid terminal flag or reward')
+        if not row['done'] and (not any(row['next_allowed_actions'])):
+            raise ValueError('Nonterminal next state has no eligible action')

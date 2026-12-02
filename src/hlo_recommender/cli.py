@@ -5,16 +5,19 @@ from dataclasses import asdict
 import json
 from pathlib import Path
 import sys
-from .data import validate_events, validate_partitions, validate_questions
-from .development import create_development_data
+from .data import validate_events, validate_questions
+from .data.development import create_development_data
+from .data.ontology import OntologyRuntime, generate_ontology_data
+from .data.resources import DATA as RESOURCE_DATA
+from .data.validation import validate_directory
 from .evaluation import binary_metrics, evaluate_queries, mean, ranking_metrics
-from .experiments import run_experiment
+from .evaluation.experiments import run_experiment
+from .evaluation.resources import add_resource_arguments
 from .io import config, grouped_split, new_run, read_jsonl, resolve, write_json, write_jsonl, provenance
 from .knowledge import HLO
 from .models.bkt import BKTParameters, LearnerStore, load_parameters, predict_events
 from .models.mt5 import download_model
 from .pipeline import Runtime
-from .ontology_data import OntologyRuntime, generate_ontology_data
 from .training import train_bkt, train_mt5
 
 def parser():
@@ -27,6 +30,9 @@ def parser():
     development.add_argument('--seed', type=int, default=42)
     ontology = data.add_parser('ontology')
     ontology.add_argument('--output', required=True)
+    resources = data.add_parser('resources', help='Build the synthetic resource benchmark')
+    resources.add_argument('--output', type=Path, required=True)
+    resources.add_argument('--seed', type=int, default=42)
     check = data.add_parser('validate')
     check.add_argument('--directory', required=True)
     split = data.add_parser('split')
@@ -47,6 +53,15 @@ def parser():
             sub.add_argument('--check-only', action='store_true')
             sub.add_argument('--ontology-data')
             sub.add_argument('--output')
+    resource_fit = train.add_parser('resources', help='Fit mT5 LoRA for resource slots')
+    resource_fit.add_argument('--data', type=Path, default=RESOURCE_DATA)
+    resource_fit.add_argument('--route', choices=['direct', 'agent'], required=True)
+    resource_fit.add_argument('--output', type=Path, required=True)
+    resource_fit.add_argument('--base', default='google/mt5-small')
+    resource_fit.add_argument('--epochs', type=int, default=8)
+    resource_fit.add_argument('--batch-size', type=int, default=16)
+    resource_fit.add_argument('--seed', type=int, default=42)
+    resource_fit.add_argument('--allow-synthetic', action='store_true')
     evaluate = commands.add_parser('evaluate').add_subparsers(dest='target', required=True)
     q = evaluate.add_parser('queries')
     q.add_argument('--data', required=True)
@@ -63,6 +78,8 @@ def parser():
     r.add_argument('--predictions', required=True)
     r.add_argument('--output', required=True)
     r.add_argument('--top-k', type=int, default=5)
+    resource_eval = evaluate.add_parser('resources', help='Compare resource retrieval on both test splits')
+    add_resource_arguments(resource_eval)
     experiment = commands.add_parser('experiment')
     experiment.add_argument('--config', dest='experiment_config', required=True)
     experiment.add_argument('--generator', choices=['template', 'mt5', 'both'])
@@ -106,18 +123,33 @@ def run(args):
     if args.command == 'download':
         return download_model(args.model, args.output, args.revision)
     if args.command == 'train':
+        if args.model == 'resources':
+            from .training.resources import train_resources
+            return train_resources(
+                args.config, args.output, route=args.route, data=args.data, allow_synthetic=args.allow_synthetic,
+                base=args.base, epochs=args.epochs, batch_size=args.batch_size, seed=args.seed,
+            )
         if args.model == 'mt5':
             return train_mt5(args.training_config, allow_synthetic=args.allow_synthetic, check_only=args.check_only, ontology_data=args.ontology_data, output=args.output)
         if args.model == 'bkt':
             return train_bkt(args.training_config, allow_synthetic=args.allow_synthetic)
-        from .models.dueling import train_policy
+        from .training.policy import train_policy
         return train_policy(args.training_config, allow_synthetic=args.allow_synthetic)
     if args.command == 'experiment':
         return run_experiment(args.experiment_config, generator_override=args.generator, checkpoint_override=args.checkpoint, output_override=args.output)
+    if args.command == 'evaluate' and args.target == 'resources':
+        from .evaluation.resources import evaluate_resources
+        return evaluate_resources(
+            args.config, args.output, data=args.data, direct=args.direct, agent=args.agent,
+            bootstrap_samples=args.bootstrap_samples,
+        )
     if args.command == 'data':
         root = Path(args.config).resolve().parent.parent
         if args.action == 'ontology':
             return generate_ontology_data(args.config, args.output)
+        if args.action == 'resources':
+            from .data.resources import build_resource_data
+            return build_resource_data(args.config, args.output, args.seed)
         if args.action == 'development':
             return create_development_data(root, args.seed)
         if args.action == 'split':
@@ -133,20 +165,7 @@ def run(args):
             for name, items in split.items():
                 write_jsonl(output / f'{args.kind}.{name}.jsonl', items)
             return {name: len(items) for name, items in split.items()}
-        directory = Path(args.directory)
-        partitions = {name: read_jsonl(directory / f'questions.{name}.jsonl') for name in ('train', 'validation', 'test')}
-        result = validate_partitions(partitions)
-        event_files = [directory / f'assessments.{name}.jsonl' for name in ('train', 'validation', 'test')]
-        if all((path.exists() for path in event_files)):
-            seen = set()
-            for path in event_files:
-                events = read_jsonl(path)
-                validate_events(events)
-                learners = {r['learner_id'] for r in events}
-                if learners & seen:
-                    raise ValueError('Learner leakage in assessment partitions')
-                seen |= learners
-        return {'status': 'passed', 'questions': result}
+        return validate_directory(args.directory, args.config)
     if args.command == 'evaluate' and args.target == 'bkt':
         rows = read_jsonl(args.data)
         predictions, metrics = predict_events(rows, load_parameters(args.model))

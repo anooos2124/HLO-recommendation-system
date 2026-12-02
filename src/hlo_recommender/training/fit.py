@@ -5,13 +5,13 @@ import json
 import math
 import random
 import sys
-from .data import validate_events, validate_partitions
-from .evaluation import binary_metrics, evaluate_queries
-from .io import config, new_run, provenance, read_jsonl, resolve, write_json, write_jsonl
-from .models.bkt import fit_bkt, predict_events
-from .models.mt5 import decode_candidates, dependencies, serialize_input
-from .pipeline import Runtime
-from .ontology_data import BODY, OntologyRuntime, validate_ontology_training_data
+from ..data import validate_events, validate_partitions
+from ..data.ontology import BODY, OntologyRuntime, validate_ontology_training_data
+from ..evaluation import binary_metrics, evaluate_queries
+from ..io import config, new_run, provenance, read_jsonl, resolve, write_json, write_jsonl
+from ..models.bkt import fit_bkt, predict_events
+from ..models.mt5 import decode_candidates, dependencies, serialize_input
+from ..pipeline import Runtime
 
 def train_bkt(path, *, allow_synthetic=False):
     cfg = config(path)

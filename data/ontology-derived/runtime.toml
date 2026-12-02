@@ -1,0 +1,4 @@
+task = "ontology_parents"
+seed = 42
+ontology = "ontology/HLO_Template_LLM.owl"
+catalog = "development/catalog.ttl"

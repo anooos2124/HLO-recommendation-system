@@ -6,6 +6,7 @@ Follow the workflow below with the project Python kernel. All modeling, training
 |---|---|
 | [Data](Data/data.ipynb) | Load, validate, split and serialize |
 | [mT5](Training/mt5.ipynb) | Preflight, download and fine-tune |
+| [Colab ontology training](Training/HLO-Colab-Training.ipynb) | Run the ontology-parent study on Colab |
 | [BKT](Training/bkt.ipynb) | Fit and update mastery |
 | [Policy](Training/policy.ipynb) | Optional transition-based training |
 | [SPARQL](Queries/sparql.ipynb) | Ground, generate, validate and execute |

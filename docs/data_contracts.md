@@ -8,7 +8,9 @@ JSONL fields: `id`, `family_id`, `data_status`, `question`, `context`, `sparql`.
 {"id":"q-001","family_id":"skill-time-01","data_status":"reviewed","question":"Find resources for arterial blood gas interpretation","context":{"level":"Junior","minutes":15},"sparql":"SELECT DISTINCT ?resource WHERE { ... }"}
 ```
 
-`data_status` is `synthetic` or `reviewed`. The example above specifies a contract; its abbreviated query is not executable. Ranking experiments additionally require `relevance`, a resource-IRI-to-grade map, and may include prior `learner_state` probabilities. References and grades are never serialized into mT5 input. Split by query family; keep paraphrases together.
+Question records use `synthetic`, `reviewed`, or `ontology_derived` for `data_status`. The example uses abbreviated SPARQL. Ranking experiments require `relevance`, a resource-IRI-to-grade map, and may include prior `learner_state` probabilities. Keep paraphrases together when splitting by query family.
+
+Resource benchmark records add a slot `target` such as `SKILL K003 LEVEL Fellow MAX 30`, the RDF skill IRI in `skill`, `gold_resources`, and a `phrasing` identifier. The seen-skill test intentionally shares skill families with training and holds out its phrasing. The validation and unseen-skill splits each reserve separate skills. Model inputs use the question and, for the agent route, the grounded skill label and code. [Data index](../data/README.md)
 
 ## Assessments
 

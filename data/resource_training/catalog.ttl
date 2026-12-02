@@ -1,0 +1,1516 @@
+@prefix ext: <https://example.org/hlo-research/> .
+@prefix hlo: <http://example.org/hlo.owl#> .
+@prefix ns1: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ext:estimatedDurationMinutes a <http://www.w3.org/2002/07/owl#DatatypeProperty> ;
+    ns1:domain hlo:LearningResource ;
+    ns1:range <http://www.w3.org/2001/XMLSchema#integer> .
+
+<https://example.org/hlo-research/resource/K001-1> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 4 .
+
+<https://example.org/hlo-research/resource/K001-2> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K001-3> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K001-4> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K001-5> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K001-6> a hlo:LearningResource ;
+    ns1:label "Clinical Order Entry Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K001> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K002-1> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 4 .
+
+<https://example.org/hlo-research/resource/K002-2> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K002-3> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K002-4> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K002-5> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K002-6> a hlo:LearningResource ;
+    ns1:label "Arterial Blood Gas Interpretation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K002> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K003-1> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K003-2> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K003-3> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K003-4> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K003-5> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K003-6> a hlo:LearningResource ;
+    ns1:label "Central Line Insertion Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K003> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K004-1> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K004-2> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K004-3> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K004-4> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K004-5> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K004-6> a hlo:LearningResource ;
+    ns1:label "Trauma Assessment Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K004> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K005-1> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K005-2> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K005-3> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K005-4> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K005-5> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K005-6> a hlo:LearningResource ;
+    ns1:label "Point of Care Ultrasound Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K005> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K006-1> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K006-2> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K006-3> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K006-4> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K006-5> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K006-6> a hlo:LearningResource ;
+    ns1:label "Patient Counseling Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K006> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K007-1> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K007-2> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K007-3> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K007-4> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K007-5> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K007-6> a hlo:LearningResource ;
+    ns1:label "Focused History Taking Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K007> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K008-1> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K008-2> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K008-3> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K008-4> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K008-5> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K008-6> a hlo:LearningResource ;
+    ns1:label "Antibiotic Selection Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K008> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K009-1> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K009-2> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K009-3> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K009-4> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K009-5> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K009-6> a hlo:LearningResource ;
+    ns1:label "Mechanical Ventilation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K009> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K010-1> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K010-2> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K010-3> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K010-4> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K010-5> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K010-6> a hlo:LearningResource ;
+    ns1:label "Discharge Planning Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K010> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K011-1> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K011-2> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K011-3> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K011-4> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K011-5> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K011-6> a hlo:LearningResource ;
+    ns1:label "Critical Result Communication Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K011> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K012-1> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K012-2> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K012-3> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K012-4> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K012-5> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K012-6> a hlo:LearningResource ;
+    ns1:label "EHR Documentation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K012> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K013-1> a hlo:LearningResource ;
+    ns1:label "Airway Management Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K013-2> a hlo:LearningResource ;
+    ns1:label "Airway Management Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K013-3> a hlo:LearningResource ;
+    ns1:label "Airway Management Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K013-4> a hlo:LearningResource ;
+    ns1:label "Airway Management Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K013-5> a hlo:LearningResource ;
+    ns1:label "Airway Management Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K013-6> a hlo:LearningResource ;
+    ns1:label "Airway Management Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K013> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K014-1> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K014-2> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K014-3> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K014-4> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K014-5> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K014-6> a hlo:LearningResource ;
+    ns1:label "Clinical Handover Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K014> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K015-1> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K015-2> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K015-3> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K015-4> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K015-5> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K015-6> a hlo:LearningResource ;
+    ns1:label "Medication Reconciliation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K015> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K016-1> a hlo:LearningResource ;
+    ns1:label "Physical Examination Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K016-2> a hlo:LearningResource ;
+    ns1:label "Physical Examination Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K016-3> a hlo:LearningResource ;
+    ns1:label "Physical Examination Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K016-4> a hlo:LearningResource ;
+    ns1:label "Physical Examination Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K016-5> a hlo:LearningResource ;
+    ns1:label "Physical Examination Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K016-6> a hlo:LearningResource ;
+    ns1:label "Physical Examination Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K016> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K017-1> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K017-2> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K017-3> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K017-4> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K017-5> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K017-6> a hlo:LearningResource ;
+    ns1:label "Chest X Ray Interpretation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K017> ;
+    ext:estimatedDurationMinutes 47 .
+
+<https://example.org/hlo-research/resource/K018-1> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K018-2> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K018-3> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K018-4> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K018-5> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K018-6> a hlo:LearningResource ;
+    ns1:label "Fluid Resuscitation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K018> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K019-1> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K019-2> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K019-3> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K019-4> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K019-5> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K019-6> a hlo:LearningResource ;
+    ns1:label "Pain Assessment Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K019> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K020-1> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K020-2> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K020-3> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K020-4> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K020-5> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K020-6> a hlo:LearningResource ;
+    ns1:label "Neurological Examination Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K020> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K021-1> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K021-2> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K021-3> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K021-4> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K021-5> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K021-6> a hlo:LearningResource ;
+    ns1:label "Lumbar Puncture Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K021> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K022-1> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K022-2> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K022-3> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 18 .
+
+<https://example.org/hlo-research/resource/K022-4> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 10 .
+
+<https://example.org/hlo-research/resource/K022-5> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K022-6> a hlo:LearningResource ;
+    ns1:label "Cardiac Examination Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K022> ;
+    ext:estimatedDurationMinutes 43 .
+
+<https://example.org/hlo-research/resource/K023-1> a hlo:LearningResource ;
+    ns1:label "Case Presentation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 4 .
+
+<https://example.org/hlo-research/resource/K023-2> a hlo:LearningResource ;
+    ns1:label "Case Presentation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K023-3> a hlo:LearningResource ;
+    ns1:label "Case Presentation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 16 .
+
+<https://example.org/hlo-research/resource/K023-4> a hlo:LearningResource ;
+    ns1:label "Case Presentation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K023-5> a hlo:LearningResource ;
+    ns1:label "Case Presentation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K023-6> a hlo:LearningResource ;
+    ns1:label "Case Presentation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K023> ;
+    ext:estimatedDurationMinutes 47 .
+
+<https://example.org/hlo-research/resource/K024-1> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K024-2> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K024-3> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K024-4> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K024-5> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K024-6> a hlo:LearningResource ;
+    ns1:label "ECG Interpretation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K024> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/resource/K025-1> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Primer"@en ;
+    hlo:difficultyLevel "0.2" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 8 .
+
+<https://example.org/hlo-research/resource/K025-2> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Worked Case"@en ;
+    hlo:difficultyLevel "0.55" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 12 .
+
+<https://example.org/hlo-research/resource/K025-3> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Advanced Case"@en ;
+    hlo:difficultyLevel "0.85" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 20 .
+
+<https://example.org/hlo-research/resource/K025-4> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Extended Case"@en ;
+    hlo:difficultyLevel "0.8" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Junior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 14 .
+
+<https://example.org/hlo-research/resource/K025-5> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Short Review"@en ;
+    hlo:difficultyLevel "0.35" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 6 .
+
+<https://example.org/hlo-research/resource/K025-6> a hlo:LearningResource ;
+    ns1:label "Telemedicine Consultation Reference Chapter"@en ;
+    hlo:difficultyLevel "0.5" ;
+    hlo:recommendedFor <https://example.org/hlo-research/level/Fellow>,
+        <https://example.org/hlo-research/level/Junior>,
+        <https://example.org/hlo-research/level/Senior> ;
+    hlo:supportsObjective <https://example.org/hlo-research/objective/K025> ;
+    ext:estimatedDurationMinutes 45 .
+
+<https://example.org/hlo-research/competency/K001> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K001> .
+
+<https://example.org/hlo-research/competency/K002> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K002> .
+
+<https://example.org/hlo-research/competency/K003> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K003> .
+
+<https://example.org/hlo-research/competency/K004> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K004> .
+
+<https://example.org/hlo-research/competency/K005> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K005> .
+
+<https://example.org/hlo-research/competency/K006> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K006> .
+
+<https://example.org/hlo-research/competency/K007> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K007> .
+
+<https://example.org/hlo-research/competency/K008> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K008> .
+
+<https://example.org/hlo-research/competency/K009> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K009> .
+
+<https://example.org/hlo-research/competency/K010> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K010> .
+
+<https://example.org/hlo-research/competency/K011> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K011> .
+
+<https://example.org/hlo-research/competency/K012> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K012> .
+
+<https://example.org/hlo-research/competency/K013> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K013> .
+
+<https://example.org/hlo-research/competency/K014> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K014> .
+
+<https://example.org/hlo-research/competency/K015> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K015> .
+
+<https://example.org/hlo-research/competency/K016> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K016> .
+
+<https://example.org/hlo-research/competency/K017> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K017> .
+
+<https://example.org/hlo-research/competency/K018> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K018> .
+
+<https://example.org/hlo-research/competency/K019> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K019> .
+
+<https://example.org/hlo-research/competency/K020> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K020> .
+
+<https://example.org/hlo-research/competency/K021> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K021> .
+
+<https://example.org/hlo-research/competency/K022> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K022> .
+
+<https://example.org/hlo-research/competency/K023> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K023> .
+
+<https://example.org/hlo-research/competency/K024> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K024> .
+
+<https://example.org/hlo-research/competency/K025> a hlo:Competency ;
+    hlo:developsSkill <https://example.org/hlo-research/skill/K025> .
+
+<https://example.org/hlo-research/skill/K001> a hlo:ClinicalSkill,
+        hlo:K001 .
+
+<https://example.org/hlo-research/skill/K002> a hlo:ClinicalSkill,
+        hlo:K002 .
+
+<https://example.org/hlo-research/skill/K003> a hlo:ClinicalSkill,
+        hlo:K003 .
+
+<https://example.org/hlo-research/skill/K004> a hlo:ClinicalSkill,
+        hlo:K004 .
+
+<https://example.org/hlo-research/skill/K005> a hlo:ClinicalSkill,
+        hlo:K005 .
+
+<https://example.org/hlo-research/skill/K006> a hlo:ClinicalSkill,
+        hlo:K006 .
+
+<https://example.org/hlo-research/skill/K007> a hlo:ClinicalSkill,
+        hlo:K007 .
+
+<https://example.org/hlo-research/skill/K008> a hlo:ClinicalSkill,
+        hlo:K008 .
+
+<https://example.org/hlo-research/skill/K009> a hlo:ClinicalSkill,
+        hlo:K009 .
+
+<https://example.org/hlo-research/skill/K010> a hlo:ClinicalSkill,
+        hlo:K010 .
+
+<https://example.org/hlo-research/skill/K011> a hlo:ClinicalSkill,
+        hlo:K011 .
+
+<https://example.org/hlo-research/skill/K012> a hlo:ClinicalSkill,
+        hlo:K012 .
+
+<https://example.org/hlo-research/skill/K013> a hlo:ClinicalSkill,
+        hlo:K013 .
+
+<https://example.org/hlo-research/skill/K014> a hlo:ClinicalSkill,
+        hlo:K014 .
+
+<https://example.org/hlo-research/skill/K015> a hlo:ClinicalSkill,
+        hlo:K015 .
+
+<https://example.org/hlo-research/skill/K016> a hlo:ClinicalSkill,
+        hlo:K016 .
+
+<https://example.org/hlo-research/skill/K017> a hlo:ClinicalSkill,
+        hlo:K017 .
+
+<https://example.org/hlo-research/skill/K018> a hlo:ClinicalSkill,
+        hlo:K018 .
+
+<https://example.org/hlo-research/skill/K019> a hlo:ClinicalSkill,
+        hlo:K019 .
+
+<https://example.org/hlo-research/skill/K020> a hlo:ClinicalSkill,
+        hlo:K020 .
+
+<https://example.org/hlo-research/skill/K021> a hlo:ClinicalSkill,
+        hlo:K021 .
+
+<https://example.org/hlo-research/skill/K022> a hlo:ClinicalSkill,
+        hlo:K022 .
+
+<https://example.org/hlo-research/skill/K023> a hlo:ClinicalSkill,
+        hlo:K023 .
+
+<https://example.org/hlo-research/skill/K024> a hlo:ClinicalSkill,
+        hlo:K024 .
+
+<https://example.org/hlo-research/skill/K025> a hlo:ClinicalSkill,
+        hlo:K025 .
+
+<https://example.org/hlo-research/objective/K001> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K001> .
+
+<https://example.org/hlo-research/objective/K002> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K002> .
+
+<https://example.org/hlo-research/objective/K003> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K003> .
+
+<https://example.org/hlo-research/objective/K004> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K004> .
+
+<https://example.org/hlo-research/objective/K005> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K005> .
+
+<https://example.org/hlo-research/objective/K006> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K006> .
+
+<https://example.org/hlo-research/objective/K007> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K007> .
+
+<https://example.org/hlo-research/objective/K008> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K008> .
+
+<https://example.org/hlo-research/objective/K009> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K009> .
+
+<https://example.org/hlo-research/objective/K010> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K010> .
+
+<https://example.org/hlo-research/objective/K011> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K011> .
+
+<https://example.org/hlo-research/objective/K012> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K012> .
+
+<https://example.org/hlo-research/objective/K013> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K013> .
+
+<https://example.org/hlo-research/objective/K014> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K014> .
+
+<https://example.org/hlo-research/objective/K015> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K015> .
+
+<https://example.org/hlo-research/objective/K016> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K016> .
+
+<https://example.org/hlo-research/objective/K017> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K017> .
+
+<https://example.org/hlo-research/objective/K018> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K018> .
+
+<https://example.org/hlo-research/objective/K019> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K019> .
+
+<https://example.org/hlo-research/objective/K020> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K020> .
+
+<https://example.org/hlo-research/objective/K021> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K021> .
+
+<https://example.org/hlo-research/objective/K022> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K022> .
+
+<https://example.org/hlo-research/objective/K023> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K023> .
+
+<https://example.org/hlo-research/objective/K024> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K024> .
+
+<https://example.org/hlo-research/objective/K025> a hlo:LearningObjective ;
+    hlo:requiresCompetency <https://example.org/hlo-research/competency/K025> .
+
+<https://example.org/hlo-research/level/Fellow> a hlo:Fellow,
+        hlo:ResidentLevel .
+
+<https://example.org/hlo-research/level/Junior> a hlo:Junior,
+        hlo:ResidentLevel .
+
+<https://example.org/hlo-research/level/Senior> a hlo:ResidentLevel,
+        hlo:Senior .

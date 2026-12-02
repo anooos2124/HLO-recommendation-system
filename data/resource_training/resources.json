@@ -1,0 +1,2830 @@
+{
+  "data_status": "synthetic",
+  "resources": [
+    {
+      "id": "https://example.org/hlo-research/resource/K001-1",
+      "title": "Clinical Order Entry Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 4,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K001-2",
+      "title": "Clinical Order Entry Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K001-3",
+      "title": "Clinical Order Entry Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K001-4",
+      "title": "Clinical Order Entry Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K001-5",
+      "title": "Clinical Order Entry Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K001-6",
+      "title": "Clinical Order Entry Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K001"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-1",
+      "title": "Arterial Blood Gas Interpretation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 4,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-2",
+      "title": "Arterial Blood Gas Interpretation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-3",
+      "title": "Arterial Blood Gas Interpretation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-4",
+      "title": "Arterial Blood Gas Interpretation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-5",
+      "title": "Arterial Blood Gas Interpretation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K002-6",
+      "title": "Arterial Blood Gas Interpretation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K002"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-1",
+      "title": "Central Line Insertion Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-2",
+      "title": "Central Line Insertion Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-3",
+      "title": "Central Line Insertion Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-4",
+      "title": "Central Line Insertion Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-5",
+      "title": "Central Line Insertion Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K003-6",
+      "title": "Central Line Insertion Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K003"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-1",
+      "title": "Trauma Assessment Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-2",
+      "title": "Trauma Assessment Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-3",
+      "title": "Trauma Assessment Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-4",
+      "title": "Trauma Assessment Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-5",
+      "title": "Trauma Assessment Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K004-6",
+      "title": "Trauma Assessment Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K004"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-1",
+      "title": "Point of Care Ultrasound Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-2",
+      "title": "Point of Care Ultrasound Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-3",
+      "title": "Point of Care Ultrasound Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-4",
+      "title": "Point of Care Ultrasound Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-5",
+      "title": "Point of Care Ultrasound Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K005-6",
+      "title": "Point of Care Ultrasound Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K005"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-1",
+      "title": "Patient Counseling Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-2",
+      "title": "Patient Counseling Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-3",
+      "title": "Patient Counseling Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-4",
+      "title": "Patient Counseling Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-5",
+      "title": "Patient Counseling Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K006-6",
+      "title": "Patient Counseling Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K006"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-1",
+      "title": "Focused History Taking Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-2",
+      "title": "Focused History Taking Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-3",
+      "title": "Focused History Taking Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-4",
+      "title": "Focused History Taking Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-5",
+      "title": "Focused History Taking Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K007-6",
+      "title": "Focused History Taking Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K007"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-1",
+      "title": "Antibiotic Selection Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-2",
+      "title": "Antibiotic Selection Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-3",
+      "title": "Antibiotic Selection Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-4",
+      "title": "Antibiotic Selection Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-5",
+      "title": "Antibiotic Selection Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K008-6",
+      "title": "Antibiotic Selection Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K008"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-1",
+      "title": "Mechanical Ventilation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-2",
+      "title": "Mechanical Ventilation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-3",
+      "title": "Mechanical Ventilation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-4",
+      "title": "Mechanical Ventilation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-5",
+      "title": "Mechanical Ventilation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K009-6",
+      "title": "Mechanical Ventilation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K009"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-1",
+      "title": "Discharge Planning Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-2",
+      "title": "Discharge Planning Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-3",
+      "title": "Discharge Planning Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-4",
+      "title": "Discharge Planning Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-5",
+      "title": "Discharge Planning Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K010-6",
+      "title": "Discharge Planning Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K010"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-1",
+      "title": "Critical Result Communication Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-2",
+      "title": "Critical Result Communication Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-3",
+      "title": "Critical Result Communication Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-4",
+      "title": "Critical Result Communication Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-5",
+      "title": "Critical Result Communication Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K011-6",
+      "title": "Critical Result Communication Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K011"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-1",
+      "title": "EHR Documentation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-2",
+      "title": "EHR Documentation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-3",
+      "title": "EHR Documentation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-4",
+      "title": "EHR Documentation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-5",
+      "title": "EHR Documentation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K012-6",
+      "title": "EHR Documentation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K012"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-1",
+      "title": "Airway Management Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-2",
+      "title": "Airway Management Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-3",
+      "title": "Airway Management Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-4",
+      "title": "Airway Management Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-5",
+      "title": "Airway Management Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K013-6",
+      "title": "Airway Management Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K013"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-1",
+      "title": "Clinical Handover Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-2",
+      "title": "Clinical Handover Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-3",
+      "title": "Clinical Handover Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-4",
+      "title": "Clinical Handover Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-5",
+      "title": "Clinical Handover Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K014-6",
+      "title": "Clinical Handover Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K014"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-1",
+      "title": "Medication Reconciliation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-2",
+      "title": "Medication Reconciliation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-3",
+      "title": "Medication Reconciliation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-4",
+      "title": "Medication Reconciliation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-5",
+      "title": "Medication Reconciliation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K015-6",
+      "title": "Medication Reconciliation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K015"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-1",
+      "title": "Physical Examination Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-2",
+      "title": "Physical Examination Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-3",
+      "title": "Physical Examination Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-4",
+      "title": "Physical Examination Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-5",
+      "title": "Physical Examination Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K016-6",
+      "title": "Physical Examination Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K016"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-1",
+      "title": "Chest X Ray Interpretation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-2",
+      "title": "Chest X Ray Interpretation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-3",
+      "title": "Chest X Ray Interpretation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-4",
+      "title": "Chest X Ray Interpretation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-5",
+      "title": "Chest X Ray Interpretation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K017-6",
+      "title": "Chest X Ray Interpretation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K017"
+      ],
+      "minutes": 47,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-1",
+      "title": "Fluid Resuscitation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-2",
+      "title": "Fluid Resuscitation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-3",
+      "title": "Fluid Resuscitation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-4",
+      "title": "Fluid Resuscitation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-5",
+      "title": "Fluid Resuscitation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K018-6",
+      "title": "Fluid Resuscitation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K018"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-1",
+      "title": "Pain Assessment Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-2",
+      "title": "Pain Assessment Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-3",
+      "title": "Pain Assessment Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-4",
+      "title": "Pain Assessment Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-5",
+      "title": "Pain Assessment Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K019-6",
+      "title": "Pain Assessment Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K019"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-1",
+      "title": "Neurological Examination Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-2",
+      "title": "Neurological Examination Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-3",
+      "title": "Neurological Examination Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-4",
+      "title": "Neurological Examination Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-5",
+      "title": "Neurological Examination Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K020-6",
+      "title": "Neurological Examination Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K020"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-1",
+      "title": "Lumbar Puncture Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-2",
+      "title": "Lumbar Puncture Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-3",
+      "title": "Lumbar Puncture Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-4",
+      "title": "Lumbar Puncture Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-5",
+      "title": "Lumbar Puncture Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K021-6",
+      "title": "Lumbar Puncture Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K021"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-1",
+      "title": "Cardiac Examination Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-2",
+      "title": "Cardiac Examination Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-3",
+      "title": "Cardiac Examination Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 18,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-4",
+      "title": "Cardiac Examination Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 10,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-5",
+      "title": "Cardiac Examination Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K022-6",
+      "title": "Cardiac Examination Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K022"
+      ],
+      "minutes": 43,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-1",
+      "title": "Case Presentation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 4,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-2",
+      "title": "Case Presentation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-3",
+      "title": "Case Presentation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 16,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-4",
+      "title": "Case Presentation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-5",
+      "title": "Case Presentation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K023-6",
+      "title": "Case Presentation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K023"
+      ],
+      "minutes": 47,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-1",
+      "title": "ECG Interpretation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-2",
+      "title": "ECG Interpretation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-3",
+      "title": "ECG Interpretation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-4",
+      "title": "ECG Interpretation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-5",
+      "title": "ECG Interpretation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K024-6",
+      "title": "ECG Interpretation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K024"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-1",
+      "title": "Telemedicine Consultation Primer",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 8,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.78,
+      "difficulty": 0.2,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-2",
+      "title": "Telemedicine Consultation Worked Case",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 12,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.88,
+      "difficulty": 0.55,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-3",
+      "title": "Telemedicine Consultation Advanced Case",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 20,
+      "levels": [
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.98,
+      "difficulty": 0.85,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-4",
+      "title": "Telemedicine Consultation Extended Case",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 14,
+      "levels": [
+        "Junior"
+      ],
+      "quality": 0.96,
+      "difficulty": 0.8,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-5",
+      "title": "Telemedicine Consultation Short Review",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 6,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.84,
+      "difficulty": 0.35,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    },
+    {
+      "id": "https://example.org/hlo-research/resource/K025-6",
+      "title": "Telemedicine Consultation Reference Chapter",
+      "skills": [
+        "http://example.org/hlo.owl#K025"
+      ],
+      "minutes": 45,
+      "levels": [
+        "Junior",
+        "Senior",
+        "Fellow"
+      ],
+      "quality": 0.99,
+      "difficulty": 0.5,
+      "activity": "Any",
+      "location": "Any",
+      "prerequisites": [],
+      "active": true
+    }
+  ]
+}

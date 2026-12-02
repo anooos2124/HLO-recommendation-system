@@ -15,18 +15,16 @@ hlo inspect
 
 Activate the environment before installation. Use `pip install -e ".[model]"` for mT5 and Dueling Double DQN.
 
-## Run
+## Data
+
+Each dataset has its own directory under `data/`. The data index explains which files to use for development, ontology-parent retrieval, and resource retrieval. [Data index](data/README.md)
 
 ```bash
 hlo data validate --directory data/development
-hlo demo --output artifacts/demo/run-001
-hlo experiment --config configs/experiment.toml
-hlo recommend --generator template --question "Find resources for arterial blood gas interpretation" --level Junior --minutes 15
+hlo data validate --directory data/resource_training
 ```
 
-The template generator is an explicit baseline. mT5 inference requires a fine-tuned checkpoint.
-
-## Train
+## Training
 
 ```bash
 hlo download --model google/mt5-small --output artifacts/base/mt5-small
@@ -43,7 +41,11 @@ hlo train mt5 --config configs/mt5.development.toml --allow-synthetic
 hlo train bkt --config configs/bkt.development.toml --allow-synthetic
 ```
 
-## Evaluate
+Check the bundled ontology-parent data before training with `hlo train mt5 --config configs/mt5.toml --ontology-data data/ontology-derived --check-only`.
+
+The resource benchmark has direct and ontology-grounded mT5 routes. [Resource training protocol](docs/experiments.md#synthetic-resource-retrieval) · [Training notebooks](Notebook/Training)
+
+## Evaluation
 
 ```bash
 hlo evaluate queries --generator mt5 --checkpoint artifacts/mt5/run-001/checkpoint --data data/reviewed/questions.test.jsonl --output artifacts/evaluation/queries-001
@@ -53,21 +55,41 @@ hlo experiment --config configs/experiment.toml --generator both --checkpoint ar
 
 Use a new output directory for each run. Checkpoints, histories, predictions, metrics, input hashes and environment versions are saved together.
 
+### Resource retrieval
+
+The bundled synthetic benchmark covers 25 skills, 150 resources and 2,700 questions. The resource evaluator reports slot, retrieval and ranking metrics for both test splits in one `results.json`, with one trace per question in `per_question.jsonl`. [Executed template results](examples/results/resource_retrieval/results.json)
+
+```bash
+hlo evaluate resources --output artifacts/evaluation/resource-template
+```
+
+## Recommendation
+
+```bash
+hlo demo --output artifacts/demo/run-001
+hlo recommend --generator template --question "Find resources for arterial blood gas interpretation" --level Junior --minutes 15
+```
+
+The template generator is an explicit baseline. mT5 inference requires a fine-tuned checkpoint.
+
 ## Layout
 
 ```text
-configs/              Model, runtime and experiment settings
-data/ontology/        Original HLO LLM ontology and source hash
-data/development/     Synthetic resources, questions and assessments
-data/reference/       Preserved results from the supplied project
-docs/                 Data contracts and experimental protocol
-examples/results/     Executed development checks and experiments
-src/hlo_recommender/  Models, pipeline, training and evaluation
-tests/                Functional and methodological checks
+data/                            Datasets, source ontology and reference evidence
+src/hlo_recommender/data/         Dataset generation and validation
+src/hlo_recommender/training/     BKT, mT5, policy and Colab study workflows
+src/hlo_recommender/evaluation/   Metrics, experiments and resource route evaluation
+src/hlo_recommender/models/       Shared model definitions and inference
+configs/                         Runtime, training and experiment settings
+Notebook/                        Notebooks grouped by workflow stage
+tools/                           Training and experiment drivers
+examples/results/                Saved example evaluations
+artifacts/                       Run directories and model outputs
+tests/                           Functional and methodological checks
 ```
 
 The ontology is preserved byte for byte. The resource catalog is separate and uses a declared duration extension. Development data and saved development results are synthetic. Pretrained and fine-tuned mT5 weights are not distributed. Dueling Double DQN is an optional transition-based experiment and is not enabled in the default recommendation pipeline.
 
 ## Documentation
 
-[Research Methodology](docs/methodology.md) · [Data Contracts](docs/data_contracts.md) · [Experimental Protocol](docs/experiments.md) · [Notebook Workflows](Notebook/README.md) · [Ontology Experiment](Notebook/Colab/HLO-Colab-Training.ipynb) · [Duplication Audit](docs/duplication-audit.md)
+[Research Methodology](docs/methodology.md) · [Data Contracts](docs/data_contracts.md) · [Experimental Protocol](docs/experiments.md) · [Notebook Workflows](Notebook/README.md) · [Duplication Audit](docs/duplication-audit.md)

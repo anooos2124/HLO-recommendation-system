@@ -2,7 +2,7 @@
 from __future__ import annotations
 import math
 from collections import Counter
-from .query import QueryRejected
+from ..query import QueryRejected
 
 def mean(values):
     values = list(values)

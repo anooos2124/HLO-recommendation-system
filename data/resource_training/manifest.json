@@ -1,0 +1,31 @@
+{
+  "data_status": "synthetic",
+  "seed": 42,
+  "skills": 25,
+  "resources": 150,
+  "catalog_triples": 1284,
+  "splits": {
+    "train": 1530,
+    "validation": 432,
+    "test_unseen_skill": 432,
+    "test_seen_skill": 306
+  },
+  "test_skills": [
+    "K007",
+    "K009",
+    "K010",
+    "K015"
+  ],
+  "validation_skills": [
+    "K005",
+    "K014",
+    "K016",
+    "K020"
+  ],
+  "empty_gold_questions": {
+    "train": 0,
+    "validation": 0,
+    "test_unseen_skill": 0,
+    "test_seen_skill": 0
+  }
+}

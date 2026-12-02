@@ -1,0 +1,4 @@
+# Keep the byte-level checksums for the ontology and resource benchmark stable.
+data/ontology/HLO_Template_LLM.owl -text
+configs/default.toml text eol=lf
+data/resource_training/** text eol=lf
