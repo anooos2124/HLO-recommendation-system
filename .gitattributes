@@ -2,3 +2,7 @@
 data/ontology/HLO_Template_LLM.owl -text
 configs/default.toml text eol=lf
 data/resource_training/** text eol=lf
+artifacts/hlo-s2/** -text whitespace=cr-at-eol
+artifacts/hlo-s2/**/*.safetensors binary
+data/hlo-s2/** -text
+results/hlo-s2/** -text whitespace=cr-at-eol

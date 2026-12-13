@@ -1,0 +1,13 @@
+{
+  "task": "Named direct parent retrieval",
+  "mode": "New C1 evaluation of archived E0 adapters. No new training.",
+  "base": "google/mt5-small",
+  "base_sha256": "9daa76f0231b96162833ebfee26e886a781b72e0d95ad1a1826b9147a74a939a",
+  "source_run": "hlo_three_20261129T191321Z",
+  "source_weights": {
+    "agent_mt5": "3467fef145f7f9d0f163c639f3a9319a522390a72743a0aabe397528e22ff5aa",
+    "mt5_direct": "7bec46340d87d02d0cad37f95a3568002f74062d357687c0f5d89189ede83030"
+  },
+  "reference_id_agreement": "Every exact-match decision verified against the archived test predictions",
+  "source_notebook_module_sha256": "26e2324d60a01898a774b2ee2b2071157a7b37ac88a415f581ab057678da0638"
+}

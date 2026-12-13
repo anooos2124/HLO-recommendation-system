@@ -1,0 +1,15 @@
+{
+  "agent_mt5/metrics.json": "1bfc7efbd29d11e56165de786cba24cbc92e2b0ae6e6613da8b2302bbc8fa07e",
+  "agent_mt5/test_predictions.paraphrase.jsonl": "81f62aaf852c0c3ad5930f679ce8e45dbad5f9d5121a2200e2865ac810434f2d",
+  "agent_mt5/test_predictions.question_only.jsonl": "bc4275a99e882890cdecc58eb2207cd6a0b30db0092a98096d5ee5f92786eba0",
+  "agent_mt5/test_predictions.reference_id.jsonl": "bc4275a99e882890cdecc58eb2207cd6a0b30db0092a98096d5ee5f92786eba0",
+  "comparison.csv": "7227f23a494c2b94965b30d892a014e62eda0cdcdc1ffaef0c5e09be3a36f96b",
+  "mt5_direct/metrics.json": "d30f043c7d01d7b91602862278c03b0df1e6d07141df4ccfea58899b6de67adc",
+  "mt5_direct/test_predictions.paraphrase.jsonl": "1b083a89af565c66ff4c25cdf45e603113845dce54e93854c99d7a2e235299ac",
+  "mt5_direct/test_predictions.question_only.jsonl": "1dd01e4338beeefbc0fcad087cf996f083910cf19cb7afe9584581544e94ddd1",
+  "mt5_direct/test_predictions.reference_id.jsonl": "570ec5a0f895fec0ca402ae09fc8b2223bebba657401d4774bd8fe01b4c307e8",
+  "paraphrase_test.jsonl": "c7e24f95384bc7c28b808470115cc69b00c03f2dea97ed609965e5a517c6beb7",
+  "protocol.json": "b61c03d6c4693541924a896340b7d16fe9e20c4a400405c51c28ad73a52e5fd2",
+  "run.json": "cbc6f651cb819d281a3e48aa69a7dda8d76b94af8e9b6a20b9b3d2a04d817772",
+  "template_test_predictions.jsonl": "aa7a0da10adc56590882be383b6ed4c58986580722bee00d4990b067841a734f"
+}

@@ -1,0 +1,10 @@
+direct adapter_sha256 a7e765bf904408a0ec44a60ee7f94a39c07863734b1424031d7f684556c19d34
+test_seen_skill 306 110 [('SKILL K004', 130), ('SKILL K002', 50), ('SKILL K023', 35)]
+replay 6 / 6
+test_unseen_skill 432 0 [('SKILL K004', 179), ('SKILL K023', 116), ('SKILL K006', 54)]
+replay 6 / 6
+agent adapter_sha256 71e57fcd9fa0ce3c43a397ce16ce59e563a444a33b6cf5e75d8b5de75b77cf93
+test_seen_skill 306 306 [('SKILL K001', 18), ('SKILL K002', 18), ('SKILL K003', 18)]
+replay 6 / 6
+test_unseen_skill 432 432 [('SKILL K007', 108), ('SKILL K009', 108), ('SKILL K010', 108)]
+replay 6 / 6

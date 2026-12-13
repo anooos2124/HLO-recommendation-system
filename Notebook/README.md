@@ -4,6 +4,7 @@ Follow the workflow below with the project Python kernel. All modeling, training
 
 | Notebook | Operation |
 |---|---|
+| [HLO-S2 weights and logs](Evaluation/HLO-S2_Weights_and_Logs.ipynb) | Verify and export the six adapters and their evidence |
 | [Data](Data/data.ipynb) | Load, validate, split and serialize |
 | [mT5](Training/mt5.ipynb) | Preflight, download and fine-tune |
 | [Colab ontology training](Training/HLO-Colab-Training.ipynb) | Run the ontology-parent study on Colab |
@@ -15,8 +16,8 @@ Follow the workflow below with the project Python kernel. All modeling, training
 | [Pipeline](pipeline.ipynb) | Training, plotting, and adaptive recommendation |
 
 ```bash
-git clone https://github.com/asgmodel/recommendation-system.git
-cd recommendation-system
+git clone --branch review/hlo-s2-trained-adapters https://github.com/anooos2124/HLO-recommendation-system.git
+cd HLO-recommendation-system
 python -m pip install -e . jupyterlab ipykernel
 python -m jupyter lab Notebook
 ```

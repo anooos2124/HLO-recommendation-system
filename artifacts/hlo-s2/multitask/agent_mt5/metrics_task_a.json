@@ -1,0 +1,66 @@
+{
+  "best_epoch": 10,
+  "completed_epochs": 30,
+  "fit": {
+    "arm": "agent_mt5",
+    "tasks": [
+      "named_direct_parent",
+      "resource_retrieval"
+    ],
+    "train_pairs": 3452,
+    "task_a_train": 1922,
+    "task_b_train": 1530,
+    "trainable_parameters": 344064,
+    "total_parameters": 300520832,
+    "epochs": 30,
+    "batch_size": 32,
+    "lr": 0.001,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "warmup_fraction": 0.1,
+    "optimizer_steps": 3240,
+    "seed": 42,
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "task_a": {
+    "reference_id": {
+      "valid": 0.9984423676012462,
+      "answer_f1": 0.9984423676012462,
+      "exact_match": 0.9984423676012462,
+      "joint_exact": 0.9984423676012462,
+      "n": 642,
+      "families": 321,
+      "joint_exact_count": 641,
+      "errors": {
+        "unsupported_query": 1
+      }
+    },
+    "question_only": {
+      "valid": 0.9984423676012462,
+      "answer_f1": 0.9984423676012462,
+      "exact_match": 0.9984423676012462,
+      "joint_exact": 0.9984423676012462,
+      "n": 642,
+      "families": 321,
+      "joint_exact_count": 641,
+      "errors": {
+        "unsupported_query": 1
+      }
+    },
+    "paraphrase": {
+      "valid": 0.9929906542056075,
+      "answer_f1": 0.9898753894080997,
+      "exact_match": 0.9898753894080997,
+      "joint_exact": 0.955607476635514,
+      "n": 1284,
+      "families": 321,
+      "joint_exact_count": 1227,
+      "errors": {
+        "unsupported_query": 1,
+        "link_failed": 8
+      }
+    }
+  }
+}

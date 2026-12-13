@@ -1,0 +1,154 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797178042.345286    5406 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797178046.350137    5406 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+/usr/local/lib/python3.13/dist-packages/transformers/convert_slow_tokenizer.py:564: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+You're using a T5TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[multitask] mt5_direct epoch 1/30 {"epoch": 1, "train_loss": 24.452033890618218, "val_a_joint_exact": 0.0, "val_b_slot_em": 0.0, "val_mean": 0.0, "seconds": 84.87}
+[multitask] mt5_direct epoch 2/30 {"epoch": 2, "train_loss": 7.015707205843042, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.27}
+[multitask] mt5_direct epoch 3/30 {"epoch": 3, "train_loss": 1.654564058891049, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 25.28}
+[multitask] mt5_direct epoch 4/30 {"epoch": 4, "train_loss": 0.5553551817105876, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 27.38}
+[multitask] mt5_direct epoch 5/30 {"epoch": 5, "train_loss": 0.21867960974298142, "val_a_joint_exact": 0.9968847352024922, "val_b_slot_em": 0.0, "val_mean": 0.4984423676012461, "seconds": 61.6}
+[multitask] mt5_direct epoch 6/30 {"epoch": 6, "train_loss": 0.1661729211056674, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 25.13}
+[multitask] mt5_direct epoch 7/30 {"epoch": 7, "train_loss": 0.1394210452972739, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.62}
+[multitask] mt5_direct epoch 8/30 {"epoch": 8, "train_loss": 0.12688756658247224, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.66}
+[multitask] mt5_direct epoch 9/30 {"epoch": 9, "train_loss": 0.12168539570713485, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.82}
+[multitask] mt5_direct epoch 10/30 {"epoch": 10, "train_loss": 0.12362527291945836, "val_a_joint_exact": 1.0, "val_b_slot_em": 0.0, "val_mean": 0.5, "seconds": 60.38}
+[multitask] mt5_direct epoch 11/30 {"epoch": 11, "train_loss": 0.10986399419467759, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.78}
+[multitask] mt5_direct epoch 12/30 {"epoch": 12, "train_loss": 0.10394659748783817, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.72}
+[multitask] mt5_direct epoch 13/30 {"epoch": 13, "train_loss": 0.09963281801039423, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.61}
+[multitask] mt5_direct epoch 14/30 {"epoch": 14, "train_loss": 0.09360180981457233, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.58}
+[multitask] mt5_direct epoch 15/30 {"epoch": 15, "train_loss": 0.08435411834054524, "val_a_joint_exact": 1.0, "val_b_slot_em": 0.0, "val_mean": 0.5, "seconds": 58.3}
+[multitask] mt5_direct epoch 16/30 {"epoch": 16, "train_loss": 0.07852240748427532, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.51}
+[multitask] mt5_direct epoch 17/30 {"epoch": 17, "train_loss": 0.07179358085893371, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.57}
+[multitask] mt5_direct epoch 18/30 {"epoch": 18, "train_loss": 0.06284629941607515, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.58}
+[multitask] mt5_direct epoch 19/30 {"epoch": 19, "train_loss": 0.05785029400484981, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.56}
+[multitask] mt5_direct epoch 20/30 {"epoch": 20, "train_loss": 0.048714438306719614, "val_a_joint_exact": 1.0, "val_b_slot_em": 0.0, "val_mean": 0.5, "seconds": 58.38}
+[multitask] mt5_direct epoch 21/30 {"epoch": 21, "train_loss": 0.042644738327470365, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.63}
+[multitask] mt5_direct epoch 22/30 {"epoch": 22, "train_loss": 0.038417368221821055, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.68}
+[multitask] mt5_direct epoch 23/30 {"epoch": 23, "train_loss": 0.03669092974935969, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.56}
+[multitask] mt5_direct epoch 24/30 {"epoch": 24, "train_loss": 0.03510840473420642, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.53}
+[multitask] mt5_direct epoch 25/30 {"epoch": 25, "train_loss": 0.02784852704671384, "val_a_joint_exact": 1.0, "val_b_slot_em": 0.0, "val_mean": 0.5, "seconds": 59.04}
+[multitask] mt5_direct epoch 26/30 {"epoch": 26, "train_loss": 0.02832300716114265, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.56}
+[multitask] mt5_direct epoch 27/30 {"epoch": 27, "train_loss": 0.02736092175150083, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.58}
+[multitask] mt5_direct epoch 28/30 {"epoch": 28, "train_loss": 0.023882135671253007, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.61}
+[multitask] mt5_direct epoch 29/30 {"epoch": 29, "train_loss": 0.023768893542216608, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.53}
+[multitask] mt5_direct epoch 30/30 {"epoch": 30, "train_loss": 0.023430331864532222, "val_a_joint_exact": 1.0, "val_b_slot_em": 0.0, "val_mean": 0.5, "seconds": 58.9}
+/usr/local/lib/python3.13/dist-packages/transformers/convert_slow_tokenizer.py:564: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+You're using a T5TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[multitask] agent_mt5 epoch 1/30 {"epoch": 1, "train_loss": 23.518346574571396, "val_a_joint_exact": 0.0, "val_b_slot_em": 0.0, "val_mean": 0.0, "seconds": 144.58}
+[multitask] agent_mt5 epoch 2/30 {"epoch": 2, "train_loss": 6.556827037422745, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.5}
+[multitask] agent_mt5 epoch 3/30 {"epoch": 3, "train_loss": 1.5247901253126286, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.61}
+[multitask] agent_mt5 epoch 4/30 {"epoch": 4, "train_loss": 0.44847136170223906, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 43.03}
+[multitask] agent_mt5 epoch 5/30 {"epoch": 5, "train_loss": 0.13793758737544218, "val_a_joint_exact": 0.9968847352024922, "val_b_slot_em": 0.9930555555555556, "val_mean": 0.9949701453790238, "seconds": 104.01}
+[multitask] agent_mt5 epoch 6/30 {"epoch": 6, "train_loss": 0.07246626764363437, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 39.86}
+[multitask] agent_mt5 epoch 7/30 {"epoch": 7, "train_loss": 0.04241552455695691, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 36.72}
+[multitask] agent_mt5 epoch 8/30 {"epoch": 8, "train_loss": 0.038195761998563456, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 43.19}
+[multitask] agent_mt5 epoch 9/30 {"epoch": 9, "train_loss": 0.030150340546646878, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 41.92}
+[multitask] agent_mt5 epoch 10/30 {"epoch": 10, "train_loss": 0.025521966779639048, "val_a_joint_exact": 1.0, "val_b_slot_em": 1.0, "val_mean": 1.0, "seconds": 101.43}
+[multitask] agent_mt5 epoch 11/30 {"epoch": 11, "train_loss": 0.019962683432149114, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.54}
+[multitask] agent_mt5 epoch 12/30 {"epoch": 12, "train_loss": 0.017738549465623994, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.38}
+[multitask] agent_mt5 epoch 13/30 {"epoch": 13, "train_loss": 0.0182169087153549, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.37}
+[multitask] agent_mt5 epoch 14/30 {"epoch": 14, "train_loss": 0.013347808201581723, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 42.55}
+[multitask] agent_mt5 epoch 15/30 {"epoch": 15, "train_loss": 0.013338132043524334, "val_a_joint_exact": 1.0, "val_b_slot_em": 1.0, "val_mean": 1.0, "seconds": 102.77}
+[multitask] agent_mt5 epoch 16/30 {"epoch": 16, "train_loss": 0.011529803746034977, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 33.05}
+[multitask] agent_mt5 epoch 17/30 {"epoch": 17, "train_loss": 0.01049633948261746, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 28.99}
+[multitask] agent_mt5 epoch 18/30 {"epoch": 18, "train_loss": 0.01020885353931657, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 26.65}
+[multitask] agent_mt5 epoch 19/30 {"epoch": 19, "train_loss": 0.010154643553067689, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.91}
+[multitask] agent_mt5 epoch 20/30 {"epoch": 20, "train_loss": 0.009128191746572999, "val_a_joint_exact": 1.0, "val_b_slot_em": 1.0, "val_mean": 1.0, "seconds": 59.73}
+[multitask] agent_mt5 epoch 21/30 {"epoch": 21, "train_loss": 0.008482874754850787, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.83}
+[multitask] agent_mt5 epoch 22/30 {"epoch": 22, "train_loss": 0.007569674005261967, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.83}
+[multitask] agent_mt5 epoch 23/30 {"epoch": 23, "train_loss": 0.007241564552209133, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.77}
+[multitask] agent_mt5 epoch 24/30 {"epoch": 24, "train_loss": 0.007104005250126917, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.81}
+[multitask] agent_mt5 epoch 25/30 {"epoch": 25, "train_loss": 0.007217347894092435, "val_a_joint_exact": 1.0, "val_b_slot_em": 1.0, "val_mean": 1.0, "seconds": 59.57}
+[multitask] agent_mt5 epoch 26/30 {"epoch": 26, "train_loss": 0.005582478646559779, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.96}
+[multitask] agent_mt5 epoch 27/30 {"epoch": 27, "train_loss": 0.005597294931282738, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.99}
+[multitask] agent_mt5 epoch 28/30 {"epoch": 28, "train_loss": 0.006218804137595861, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.74}
+[multitask] agent_mt5 epoch 29/30 {"epoch": 29, "train_loss": 0.005576604285764646, "val_a_joint_exact": null, "val_b_slot_em": null, "val_mean": null, "seconds": 24.74}
+[multitask] agent_mt5 epoch 30/30 {"epoch": 30, "train_loss": 0.004530699634213104, "val_a_joint_exact": 1.0, "val_b_slot_em": 1.0, "val_mean": 1.0, "seconds": 60.04}
+RESULTS {
+ "mt5_direct": {
+  "task_a": {
+   "reference_id": [
+    642,
+    642,
+    1.0
+   ],
+   "question_only": [
+    3,
+    642,
+    0.0047
+   ],
+   "paraphrase": [
+    3,
+    1284,
+    0.0023
+   ]
+  }
+ },
+ "agent_mt5": {
+  "task_a": {
+   "reference_id": [
+    641,
+    642,
+    0.9984
+   ],
+   "question_only": [
+    641,
+    642,
+    0.9984
+   ],
+   "paraphrase": [
+    1227,
+    1284,
+    0.9556
+   ]
+  }
+ },
+ "task_b": {
+  "test_unseen_skill": {
+   "template": {
+    "validity": 1.0,
+    "joint_slot_em": 1.0,
+    "set_f1": 1.0,
+    "ndcg_at_k": 0.9861
+   },
+   "direct": {
+    "validity": 1.0,
+    "joint_slot_em": 0.0,
+    "set_f1": 0.0,
+    "ndcg_at_k": 0.0
+   },
+   "agent": {
+    "validity": 1.0,
+    "joint_slot_em": 1.0,
+    "set_f1": 1.0,
+    "ndcg_at_k": 0.9861
+   }
+  },
+  "test_seen_skill": {
+   "template": {
+    "validity": 1.0,
+    "joint_slot_em": 1.0,
+    "set_f1": 1.0,
+    "ndcg_at_k": 1.0
+   },
+   "direct": {
+    "validity": 1.0,
+    "joint_slot_em": 0.3595,
+    "set_f1": 0.3595,
+    "ndcg_at_k": 0.3595
+   },
+   "agent": {
+    "validity": 1.0,
+    "joint_slot_em": 1.0,
+    "set_f1": 1.0,
+    "ndcg_at_k": 1.0
+   }
+  }
+ }
+}

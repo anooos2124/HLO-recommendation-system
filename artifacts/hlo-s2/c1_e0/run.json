@@ -1,0 +1,166 @@
+{
+  "started_utc": "2026-12-13T15:58:11.424208+00:00",
+  "config": {
+    "logs": "../evidence/C1",
+    "name": "C1_E0_reassessment",
+    "base": "../base",
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 5e-05,
+    "rank": 8,
+    "alpha": 16,
+    "eval_batch_size": 16,
+    "eval_every": 5,
+    "patience": 0,
+    "limit": 0,
+    "arms": "mt5_direct,agent_mt5",
+    "adapters": "logs/hlo_three_20261129T191321Z"
+  },
+  "git_commit": "c491a90f12d55fd47d80f833151baad63356ea38",
+  "ontology_sha256": "b8e8bad2545126b90e5bc2a6d6fdfb47af4846ee8fda39eaf56326bd0e9aa342",
+  "splits": {
+    "train": 1922,
+    "validation": 642,
+    "test": 642
+  },
+  "split_sha256": {
+    "train": "516eb9841eeb684e5a910a10a2ee27439d71780f086a7f0e10f30905851ff4d3",
+    "validation": "e438ee00640ae39ee993f0bc4558ed92e5eb7eb09a09f78bb04b9bcccb6c58bd",
+    "test": "ea94600bb867089e31d5bccaef708146df1e285e034a05c2abdf89b1e82e11bb"
+  },
+  "torch": "2.8.0+cpu",
+  "device": "cpu",
+  "gpu": null,
+  "label_index_size": 1603,
+  "test_label_links_correct": 642,
+  "paraphrase_cases": 1284,
+  "paraphrase_links_correct": 1228,
+  "arms": {
+    "agent_template": {
+      "reference_id": {
+        "valid": 1.0,
+        "answer_f1": 1.0,
+        "exact_match": 1.0,
+        "joint_exact": 1.0,
+        "n": 642,
+        "families": 321,
+        "joint_exact_count": 642,
+        "errors": {}
+      }
+    },
+    "mt5_direct": {
+      "reference_id": {
+        "valid": 0.9937694704049844,
+        "answer_f1": 0.9937694704049844,
+        "exact_match": 0.9937694704049844,
+        "joint_exact": 0.9937694704049844,
+        "n": 642,
+        "families": 321,
+        "joint_exact_count": 638,
+        "errors": {
+          "unsupported_query": 4
+        }
+      },
+      "question_only": {
+        "valid": 0.0,
+        "answer_f1": 0.0,
+        "exact_match": 0.0,
+        "joint_exact": 0.0,
+        "n": 642,
+        "families": 321,
+        "joint_exact_count": 0,
+        "errors": {
+          "unsupported_query": 630,
+          "unknown_class": 12
+        }
+      },
+      "paraphrase": {
+        "valid": 0.000778816199376947,
+        "answer_f1": 0.0,
+        "exact_match": 0.0,
+        "joint_exact": 0.0,
+        "n": 1284,
+        "families": 321,
+        "joint_exact_count": 0,
+        "errors": {
+          "unsupported_query": 1266,
+          "unknown_class": 17
+        }
+      }
+    },
+    "agent_mt5": {
+      "reference_id": {
+        "valid": 0.9937694704049844,
+        "answer_f1": 0.9937694704049844,
+        "exact_match": 0.9937694704049844,
+        "joint_exact": 0.9937694704049844,
+        "n": 642,
+        "families": 321,
+        "joint_exact_count": 638,
+        "errors": {
+          "unsupported_query": 2,
+          "unknown_class": 2
+        }
+      },
+      "question_only": {
+        "valid": 0.9937694704049844,
+        "answer_f1": 0.9937694704049844,
+        "exact_match": 0.9937694704049844,
+        "joint_exact": 0.9937694704049844,
+        "n": 642,
+        "families": 321,
+        "joint_exact_count": 638,
+        "errors": {
+          "unsupported_query": 2,
+          "unknown_class": 2
+        }
+      },
+      "paraphrase": {
+        "valid": 0.9875389408099688,
+        "answer_f1": 0.9844236760124611,
+        "exact_match": 0.9844236760124611,
+        "joint_exact": 0.9501557632398754,
+        "n": 1284,
+        "families": 321,
+        "joint_exact_count": 1220,
+        "errors": {
+          "unsupported_query": 6,
+          "link_failed": 8,
+          "unknown_class": 2
+        }
+      }
+    }
+  },
+  "paired": {
+    "reference_id": {
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "question_only": {
+      "difference": 0.9937694704049844,
+      "ci95": [
+        0.9844236760124611,
+        1.0
+      ]
+    },
+    "paraphrase": {
+      "difference": 0.9501557632398754,
+      "ci95": [
+        0.9252336448598131,
+        0.9719626168224299
+      ]
+    },
+    "direct_vs_template_reference_id": {
+      "difference": -0.006230529595015576,
+      "ci95": [
+        -0.01557632398753894,
+        0.0
+      ]
+    }
+  },
+  "finished_utc": "2026-12-13T16:15:11.089852+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,241 @@
+{
+  "created_utc": "2026-12-13T17:07:19.388644+00:00",
+  "seed": 42,
+  "python": "3.12.16",
+  "versions": {
+    "hlo-recommender": null,
+    "rdflib": "7.6.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.1"
+  },
+  "input_sha256": {
+    "manifest": "76749dc70697cb43fe3da75babf001b4d8cfc79cfbfd80663738d1c8ff403c6d",
+    "ontology": "b8e8bad2545126b90e5bc2a6d6fdfb47af4846ee8fda39eaf56326bd0e9aa342",
+    "runtime_config": "b7f7cb397166574933d5091479d9931aaad4f0c7d18f999f15c61166738d45c5",
+    "catalog": "9e81969db3b15fead46b101a2f2e02f637e353244a356377fb826b4c64e07581",
+    "resources": "b413aa1c46d45ef75e1d42b4fe280eb62e4d1e9f91982cc5e3f9b48a3d106464",
+    "aliases": "39d8f5dc0b312607b85dfa2fc78a8039b2e4eaabb92a67e4904ad1b0a119487e",
+    "test_unseen_skill": "62721db11dc8230850136126c4f9dfae5c03bf251bc297c1503951df55237006",
+    "direct.test_unseen_skill": "342924b236ebefdf59a57c718a6c85c2b3d5faff473a55a1fcc49f15af6770b9",
+    "agent.test_unseen_skill": "9e312fa99b6310604a56866ae0b5be20f452fb2d8c99f7f11c38c339b96731d1",
+    "test_seen_skill": "b7923827eca858fc4f9628ac559717f9dec2a2f0392fa4e95a47003af52f3602",
+    "direct.test_seen_skill": "7a999e4d2f60e4ae5d7bac701310a78b49c79bbd0db7d3ff4a87a7e396e89c09",
+    "agent.test_seen_skill": "8320fbb41933421a40b148c36a83beb3360d85ff2c788c859c4337bf80a5641a"
+  },
+  "task": "synthetic_resource_retrieval",
+  "data_status": "synthetic",
+  "scope": "Synthetic catalog, scripted mastery snapshots and rule-generated relevance grades",
+  "template_inputs": "Skill from the alias grounder. Level and minutes from structured context.",
+  "neural_inputs": {
+    "direct": "Question text",
+    "agent": "Question text and grounded skill code and label"
+  },
+  "catalog_resources": 150,
+  "top_k": 5,
+  "splits": {
+    "test_unseen_skill": {
+      "questions": 432,
+      "skill_families": 4,
+      "routes": {
+        "template": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 1.0,
+            "slot_code_acc": 1.0,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0,
+            "set_f1": 1.0,
+            "exact_set_match": 1.0,
+            "top1": 0.9861111111111112,
+            "hit3": 0.9861111111111112,
+            "hit5": 0.9861111111111112,
+            "mrr": 0.9861111111111112,
+            "map_at_k": 0.9861111111111112,
+            "ndcg_at_k": 0.9861111111111112,
+            "precision_at_k": 0.6148148148148148
+          },
+          "outcomes": {
+            "accepted": 432
+          }
+        },
+        "direct": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 0.0,
+            "slot_code_acc": 0.0,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 0.0,
+            "set_recall": 0.0,
+            "set_f1": 0.0,
+            "exact_set_match": 0.0,
+            "top1": 0.0,
+            "hit3": 0.0,
+            "hit5": 0.0,
+            "mrr": 0.0,
+            "map_at_k": 0.0,
+            "ndcg_at_k": 0.0,
+            "precision_at_k": 0.0
+          },
+          "outcomes": {
+            "wrong_answer": 432
+          }
+        },
+        "agent": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 1.0,
+            "slot_code_acc": 1.0,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0,
+            "set_f1": 1.0,
+            "exact_set_match": 1.0,
+            "top1": 0.9861111111111112,
+            "hit3": 0.9861111111111112,
+            "hit5": 0.9861111111111112,
+            "mrr": 0.9861111111111112,
+            "map_at_k": 0.9861111111111112,
+            "ndcg_at_k": 0.9861111111111112,
+            "precision_at_k": 0.6148148148148148
+          },
+          "outcomes": {
+            "accepted": 432
+          }
+        }
+      },
+      "paired_bootstrap_joint_slot_em": [
+        {
+          "comparison": "template - direct",
+          "difference": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        {
+          "comparison": "template - agent",
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "comparison": "direct - agent",
+          "difference": -1.0,
+          "low": -1.0,
+          "high": -1.0
+        }
+      ]
+    },
+    "test_seen_skill": {
+      "questions": 306,
+      "skill_families": 17,
+      "routes": {
+        "template": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 1.0,
+            "slot_code_acc": 1.0,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0,
+            "set_f1": 1.0,
+            "exact_set_match": 1.0,
+            "top1": 1.0,
+            "hit3": 1.0,
+            "hit5": 1.0,
+            "mrr": 1.0,
+            "map_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "precision_at_k": 0.6189542483660131
+          },
+          "outcomes": {
+            "accepted": 306
+          }
+        },
+        "direct": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 0.35947712418300654,
+            "slot_code_acc": 0.35947712418300654,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 0.35947712418300654,
+            "set_recall": 0.35947712418300654,
+            "set_f1": 0.35947712418300654,
+            "exact_set_match": 0.35947712418300654,
+            "top1": 0.35947712418300654,
+            "hit3": 0.35947712418300654,
+            "hit5": 0.35947712418300654,
+            "mrr": 0.35947712418300654,
+            "map_at_k": 0.35947712418300654,
+            "ndcg_at_k": 0.35947712418300654,
+            "precision_at_k": 0.22418300653594775
+          },
+          "outcomes": {
+            "wrong_answer": 196,
+            "accepted": 110
+          }
+        },
+        "agent": {
+          "status": "evaluated",
+          "metrics": {
+            "validity": 1.0,
+            "joint_slot_em": 1.0,
+            "slot_code_acc": 1.0,
+            "slot_level_acc": 1.0,
+            "slot_minutes_acc": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0,
+            "set_f1": 1.0,
+            "exact_set_match": 1.0,
+            "top1": 1.0,
+            "hit3": 1.0,
+            "hit5": 1.0,
+            "mrr": 1.0,
+            "map_at_k": 1.0,
+            "ndcg_at_k": 1.0,
+            "precision_at_k": 0.6189542483660131
+          },
+          "outcomes": {
+            "accepted": 306
+          }
+        }
+      },
+      "paired_bootstrap_joint_slot_em": [
+        {
+          "comparison": "template - direct",
+          "difference": 0.6405228758169934,
+          "low": 0.434640522875817,
+          "high": 0.8333333333333334
+        },
+        {
+          "comparison": "template - agent",
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        {
+          "comparison": "direct - agent",
+          "difference": -0.6405228758169934,
+          "low": -0.8333333333333334,
+          "high": -0.434640522875817
+        }
+      ]
+    }
+  },
+  "bootstrap": {
+    "samples": 10000,
+    "resampling_unit": "skill_family",
+    "confidence_level": 0.95
+  }
+}

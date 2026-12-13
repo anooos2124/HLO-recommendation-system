@@ -1,0 +1,25 @@
+Training,Test suite,Split,Route,Requests,Joint slot matches,Retrieval cases,Mean set F1,Mean nDCG@5
+Resource_Slots,Original,test_unseen_skill,template,432,432,432,1.0,0.9861111111111112
+Resource_Slots,Original,test_unseen_skill,direct,432,0,432,0.0,0.0
+Resource_Slots,Original,test_unseen_skill,agent,432,432,432,1.0,0.9861111111111112
+Resource_Slots,Original,test_seen_skill,template,306,306,306,1.0,1.0
+Resource_Slots,Original,test_seen_skill,direct,306,18,306,0.058823529411764705,0.058823529411764705
+Resource_Slots,Original,test_seen_skill,agent,306,306,306,1.0,1.0
+Extended_Requests,Original,test_unseen_skill,template,432,432,432,1.0,0.9861111111111112
+Extended_Requests,Context,test_unseen_skill,template,52,52,40,1.0,1.0
+Extended_Requests,Original,test_unseen_skill,direct,432,0,432,0.0,0.0
+Extended_Requests,Context,test_unseen_skill,direct,52,0,40,0.0,0.0
+Extended_Requests,Original,test_unseen_skill,agent,432,432,432,1.0,0.9861111111111112
+Extended_Requests,Context,test_unseen_skill,agent,52,40,40,0.775,0.775
+Extended_Requests,Original,test_seen_skill,template,306,306,306,1.0,1.0
+Extended_Requests,Context,test_seen_skill,template,221,221,170,1.0,1.0
+Extended_Requests,Original,test_seen_skill,direct,306,20,306,0.06535947712418301,0.06535947712418301
+Extended_Requests,Context,test_seen_skill,direct,221,0,170,0.0365546218487395,0.03586190531117577
+Extended_Requests,Original,test_seen_skill,agent,306,306,306,1.0,1.0
+Extended_Requests,Context,test_seen_skill,agent,221,171,170,0.7764705882352941,0.7764705882352941
+Multi,Original,test_unseen_skill,template,432,432,432,1.0,0.9861111111111112
+Multi,Original,test_unseen_skill,direct,432,0,432,0.0,0.0
+Multi,Original,test_unseen_skill,agent,432,432,432,1.0,0.9861111111111112
+Multi,Original,test_seen_skill,template,306,306,306,1.0,1.0
+Multi,Original,test_seen_skill,direct,306,110,306,0.35947712418300654,0.35947712418300654
+Multi,Original,test_seen_skill,agent,306,306,306,1.0,1.0

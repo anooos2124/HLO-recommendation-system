@@ -2,6 +2,18 @@
 
 Research implementation of ontology-grounded mT5 query generation, BKT mastery tracking, gap detection, and context-aware resource ranking.
 
+## HLO-S2 review
+
+[Compare the three routes](results/hlo-s2/resource_comparison.csv) · [Inspect the six adapters](artifacts/hlo-s2/README.md) · [Download the packages](Notebook/Evaluation/HLO-S2_Weights_and_Logs.ipynb)
+
+| Experiment | Direct mT5 | Agent + mT5 | Evaluation |
+|---|---|---|---|
+| Resource Slots | [Weights](artifacts/hlo-s2/resource_slots/direct/best_adapter) | [Weights](artifacts/hlo-s2/resource_slots/agent/best_adapter) | [Resource tests](artifacts/hlo-s2/resource_slots/evaluation) |
+| Multitask | [Weights](artifacts/hlo-s2/multitask/mt5_direct/best_adapter) | [Weights](artifacts/hlo-s2/multitask/agent_mt5/best_adapter) | [Resource tests](artifacts/hlo-s2/multitask/task_b_eval) |
+| Extended requests | [Weights](artifacts/hlo-s2/extended_requests/direct/best_adapter) | [Weights](artifacts/hlo-s2/extended_requests/agent/best_adapter) | [Context tests](artifacts/hlo-s2/extended_requests/context_eval) |
+
+[Parent retrieval](artifacts/hlo-s2/c1_e0) is reported separately. The resource tests use synthetic requests. The agent receives ontology grounding, which affects the comparison with the direct route.
+
 ![Architecture](docs/architecture.png)
 
 ## Setup
@@ -84,11 +96,12 @@ configs/                         Runtime, training and experiment settings
 Notebook/                        Notebooks grouped by workflow stage
 tools/                           Training and experiment drivers
 examples/results/                Saved example evaluations
-artifacts/                       Run directories and model outputs
+artifacts/hlo-s2/                Trained adapters, epoch histories and prediction traces
+results/hlo-s2/                  Cross-route resource comparison
 tests/                           Functional and methodological checks
 ```
 
-The ontology is preserved byte for byte. The resource catalog is separate and uses a declared duration extension. Development data and saved development results are synthetic. Pretrained and fine-tuned mT5 weights are not distributed. Dueling Double DQN is an optional transition-based experiment and is not enabled in the default recommendation pipeline.
+The ontology is preserved byte for byte. The resource catalog is separate and uses a declared duration extension. Development data and saved development results are synthetic. Six LoRA adapters are included. Load the base model and tokenizer from `google/mt5-small`. Dueling Double DQN is an optional transition-based experiment and is not enabled in the default recommendation pipeline.
 
 ## Documentation
 

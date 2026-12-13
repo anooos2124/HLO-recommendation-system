@@ -1,5 +1,7 @@
 # Data
 
+[Extended HLO-S2 requests](hlo-s2/context) add synthetic multi-skill, incomplete and case-based questions. [Study guide](../artifacts/hlo-s2/README.md)
+
 For resource retrieval, use the catalog, aliases and question splits from the same dataset. Training configurations select the dataset that matches the experiment. [Data contracts](../docs/data_contracts.md)
 
 | Directory | Contents | Workflow |

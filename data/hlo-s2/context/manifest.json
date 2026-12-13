@@ -1,0 +1,10 @@
+{
+  "scope": "Synthetic extension only. No mT5 predictions in this file. Original test sets unchanged.",
+  "sizes": {
+    "train": 221,
+    "validation": 52,
+    "test_unseen_skill": 52,
+    "test_seen_skill": 221
+  },
+  "catalog_sha256": "9e81969db3b15fead46b101a2f2e02f637e353244a356377fb826b4c64e07581"
+}

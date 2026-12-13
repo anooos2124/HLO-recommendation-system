@@ -1,0 +1,581 @@
+{
+  "test_unseen_skill": {
+    "template": {
+      "overall": {
+        "n": 52,
+        "retrieval_n": 40,
+        "slot_em": 1.0,
+        "correct_action": 1.0,
+        "set_f1": 1.0,
+        "ndcg_at_k": 1.0,
+        "outcomes": {
+          "ready": 40,
+          "clarification_required": 12
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 4,
+          "retrieval_n": 4,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 4
+          }
+        },
+        "case_no_profile": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 4
+          }
+        },
+        "multiple": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 12
+          }
+        },
+        "multiple_no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 4
+          }
+        },
+        "no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 4
+          }
+        },
+        "no_level": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 12
+          }
+        },
+        "no_time": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 12
+          }
+        }
+      }
+    },
+    "direct": {
+      "overall": {
+        "n": 52,
+        "retrieval_n": 40,
+        "slot_em": 0.0,
+        "correct_action": 0.23076923076923078,
+        "set_f1": 0.0,
+        "ndcg_at_k": 0.0,
+        "outcomes": {
+          "ready": 12,
+          "constraint_conflict": 40
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 4,
+          "retrieval_n": 4,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 4
+          }
+        },
+        "case_no_profile": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 4
+          }
+        },
+        "multiple": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 0.0,
+          "correct_action": 1.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "ready": 12
+          }
+        },
+        "multiple_no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 4
+          }
+        },
+        "no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 4
+          }
+        },
+        "no_level": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 12
+          }
+        },
+        "no_time": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 12
+          }
+        }
+      }
+    },
+    "agent": {
+      "overall": {
+        "n": 52,
+        "retrieval_n": 40,
+        "slot_em": 0.7692307692307693,
+        "correct_action": 0.7692307692307693,
+        "set_f1": 0.775,
+        "ndcg_at_k": 0.775,
+        "outcomes": {
+          "invalid": 4,
+          "ready": 31,
+          "clarification_required": 9,
+          "grounding_conflict": 8
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 4,
+          "retrieval_n": 4,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 4
+          }
+        },
+        "case_no_profile": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 4
+          }
+        },
+        "multiple": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 0.25,
+          "correct_action": 0.25,
+          "set_f1": 0.25,
+          "ndcg_at_k": 0.25,
+          "outcomes": {
+            "invalid": 3,
+            "ready": 3,
+            "grounding_conflict": 6
+          }
+        },
+        "multiple_no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 0.25,
+          "correct_action": 0.25,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "invalid": 1,
+            "clarification_required": 1,
+            "grounding_conflict": 2
+          }
+        },
+        "no_context": {
+          "n": 4,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 4
+          }
+        },
+        "no_level": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 12
+          }
+        },
+        "no_time": {
+          "n": 12,
+          "retrieval_n": 12,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 12
+          }
+        }
+      }
+    }
+  },
+  "test_seen_skill": {
+    "template": {
+      "overall": {
+        "n": 221,
+        "retrieval_n": 170,
+        "slot_em": 1.0,
+        "correct_action": 1.0,
+        "set_f1": 1.0,
+        "ndcg_at_k": 1.0,
+        "outcomes": {
+          "ready": 170,
+          "clarification_required": 51
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 17,
+          "retrieval_n": 17,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 17
+          }
+        },
+        "case_no_profile": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 17
+          }
+        },
+        "multiple": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 51
+          }
+        },
+        "multiple_no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 17
+          }
+        },
+        "no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 17
+          }
+        },
+        "no_level": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 51
+          }
+        },
+        "no_time": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 51
+          }
+        }
+      }
+    },
+    "direct": {
+      "overall": {
+        "n": 221,
+        "retrieval_n": 170,
+        "slot_em": 0.0,
+        "correct_action": 0.18099547511312217,
+        "set_f1": 0.0365546218487395,
+        "ndcg_at_k": 0.03586190531117577,
+        "outcomes": {
+          "ready": 40,
+          "constraint_conflict": 162,
+          "invalid": 19
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 17,
+          "retrieval_n": 17,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 17
+          }
+        },
+        "case_no_profile": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 17
+          }
+        },
+        "multiple": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 0.0,
+          "correct_action": 0.7843137254901961,
+          "set_f1": 0.12184873949579832,
+          "ndcg_at_k": 0.11953968437058592,
+          "outcomes": {
+            "ready": 40,
+            "constraint_conflict": 11
+          }
+        },
+        "multiple_no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 15,
+            "invalid": 2
+          }
+        },
+        "no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "constraint_conflict": 12,
+            "invalid": 5
+          }
+        },
+        "no_level": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 41,
+            "invalid": 10
+          }
+        },
+        "no_time": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 0.0,
+          "correct_action": 0.0,
+          "set_f1": 0.0,
+          "ndcg_at_k": 0.0,
+          "outcomes": {
+            "constraint_conflict": 49,
+            "invalid": 2
+          }
+        }
+      }
+    },
+    "agent": {
+      "overall": {
+        "n": 221,
+        "retrieval_n": 170,
+        "slot_em": 0.7737556561085973,
+        "correct_action": 0.7737556561085973,
+        "set_f1": 0.7764705882352941,
+        "ndcg_at_k": 0.7764705882352941,
+        "outcomes": {
+          "grounding_conflict": 49,
+          "ready": 132,
+          "clarification_required": 39,
+          "invalid": 1
+        }
+      },
+      "scenarios": {
+        "case": {
+          "n": 17,
+          "retrieval_n": 17,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 17
+          }
+        },
+        "case_no_profile": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 17
+          }
+        },
+        "multiple": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 0.2549019607843137,
+          "correct_action": 0.2549019607843137,
+          "set_f1": 0.2549019607843137,
+          "ndcg_at_k": 0.2549019607843137,
+          "outcomes": {
+            "grounding_conflict": 38,
+            "ready": 13
+          }
+        },
+        "multiple_no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 0.29411764705882354,
+          "correct_action": 0.29411764705882354,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "grounding_conflict": 11,
+            "clarification_required": 5,
+            "invalid": 1
+          }
+        },
+        "no_context": {
+          "n": 17,
+          "retrieval_n": 0,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": null,
+          "ndcg_at_k": null,
+          "outcomes": {
+            "clarification_required": 17
+          }
+        },
+        "no_level": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 51
+          }
+        },
+        "no_time": {
+          "n": 51,
+          "retrieval_n": 51,
+          "slot_em": 1.0,
+          "correct_action": 1.0,
+          "set_f1": 1.0,
+          "ndcg_at_k": 1.0,
+          "outcomes": {
+            "ready": 51
+          }
+        }
+      }
+    }
+  }
+}

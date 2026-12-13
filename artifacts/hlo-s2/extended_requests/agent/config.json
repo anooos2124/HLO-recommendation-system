@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-13T16:42:47.743064+00:00",
+  "seed": 42,
+  "python": "3.13.18",
+  "versions": {
+    "hlo-recommender": "0.2.0",
+    "rdflib": "7.6.0",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1"
+  },
+  "input_sha256": {
+    "train": "7b9f09b50648812fe37019715e66365b8d2111b6ef2a04e55ac4e640a294e32e",
+    "validation": "b554f30cd76b0f24d887476a87ab6ef4f40c0ab87687aa3d4a735489578efc61",
+    "test_unseen_skill": "62721db11dc8230850136126c4f9dfae5c03bf251bc297c1503951df55237006",
+    "test_seen_skill": "b7923827eca858fc4f9628ac559717f9dec2a2f0392fa4e95a47003af52f3602",
+    "context.train": "0d2433e6398e67da99a0b5ae6fae64a531e069cde737ddb0c5cbf592924e43df",
+    "context.validation": "12791b57c3512b2fea1d0039b2913a313da1859a65794d2358ea1334199292ba",
+    "context.test_unseen_skill": "68c796bfdc85ffb780209104cf10d0189eafc9837050965d8d8d9e5f02cdd09c",
+    "context.test_seen_skill": "d02df96936fb24bf29859938507ea2efa526c3ce94681a65e7aef97e57a8bd0c",
+    "aliases": "39d8f5dc0b312607b85dfa2fc78a8039b2e4eaabb92a67e4904ad1b0a119487e"
+  },
+  "task": "resource_slot_generation",
+  "data_status": "synthetic",
+  "status": "trained",
+  "route": "agent",
+  "extended": true,
+  "base": "google/mt5-small",
+  "base_revision": "73fb5dbe4756edadc8fbe8c769b0a109493acf7a",
+  "epochs": 8,
+  "batch_size": 16,
+  "trainable_parameters": 344064,
+  "best_epoch": 8,
+  "best_validation_loss": 0.00025865311437411474,
+  "counts": {
+    "train": 1751,
+    "validation": 432,
+    "test_unseen_skill": 432,
+    "test_seen_skill": 306
+  }
+}
